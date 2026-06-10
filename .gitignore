@@ -1,0 +1,13 @@
+# build artifacts
+/opa-authz
+/server
+*.exe
+*.test
+
+# editor / os
+.idea/
+.vscode/
+.DS_Store
+
+# tooling state (not part of the project)
+.omc/
